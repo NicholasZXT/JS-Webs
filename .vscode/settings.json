@@ -1,8 +1,13 @@
 // .vscode/settings.json
 {
   "outline.showVariables": true,
-  // ✅ 禁用 TS 对未使用导入的诊断
-  "typescript.reportUnnecessaryImports": "off",
-  // ✅ 如果 JS 文件也有此问题
-  "javascript.reportUnnecessaryImports": "off"
+  // 允许提示用户对 Intellisense 使用在工作区中配置的 TypeScript 版本。
+  "js/ts.tsdk.promptToUseWorkspaceVersion": true,
+  // 指向目标 TS SDK 里的`tsserver.js`文件（适用于 TS 5.x/6.x 版本）。
+  "js/ts.tsdk.path": "./language-basics/node_modules/typescript/lib",
+  // "js/ts.tsdk.path": "./llm-apps/node_modules/typescript/lib",
+  // "js/ts.tsdk.path": "./web-backend/node_modules/typescript/lib",
+  // "js/ts.tsdk.path": "./web-frontend-react/node_modules/typescript/lib",
+  // "js/ts.tsdk.path": "./web-frontend-vue3/node_modules/typescript/lib",
+  "js/ts.experimental.useTsgo": false,
 }
